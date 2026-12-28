@@ -469157,3 +469157,21 @@ Git Logs Backup:
 Already up to date.
 To https://github.com/FLARE-forecast/SUNP-data.git
    6cf1e5a3..0095a3c3  lspa-computer-log -> lspa-computer-log
+[lspa-computer-log 8900b53a] Daily Push
+ 1 file changed, 5 insertions(+)
+To https://github.com/FLARE-forecast/SUNP-data.git
+   0095a3c3..8900b53a  lspa-computer-log -> lspa-computer-log
+ 
+-------------- Mon 12/28/2026 13:05:02.49 --------------  
+ 
+Git Data Backup: 
+[sunp-buoy-data 9f2a9615] Daily Push
+ 2 files changed, 66 insertions(+)
+Already up to date.
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File CR6_SUNP_SUNP_buoy_met.csv is 95.01 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+To https://github.com/FLARE-forecast/SUNP-data.git
+   36dfb579..9f2a9615  sunp-buoy-data -> sunp-buoy-data
+ 
+Git Logs Backup: 
